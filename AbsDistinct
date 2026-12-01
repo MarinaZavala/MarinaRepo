@@ -1,0 +1,7 @@
+def solution(A):
+    for i in range(len(A)):
+        if A[i] < 0:
+            A[i]=A[i]*-1
+    test = set(A)
+    return (len(test))
+    pass
