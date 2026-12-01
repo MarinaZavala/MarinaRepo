@@ -1,0 +1,18 @@
+def solution(A):
+    A.sort()
+
+    left = 0
+    right = len(A) - 1
+    minsum = (99999999999999999999)
+
+    while left <= right:
+        sum=A[left]+A[right]
+        minsum = min(minsum, abs(sum))
+        if sum > 0:
+            right -= 1
+        elif sum < 0:
+            left += 1
+        else:
+            return 0
+    return minsum
+    pass
